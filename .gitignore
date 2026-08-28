@@ -1,0 +1,8 @@
+.build/
+dist/
+delivery/
+*.xcresult
+*.zip
+*.sha256
+.DS_Store
+xcuserdata/
